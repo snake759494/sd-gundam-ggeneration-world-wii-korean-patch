@@ -1,0 +1,50 @@
+layout/ssmasterselect#25	0,0,192,32	아무로 레이	l w3
+layout/ssmasterselect#26	0,0,192,32	샤아 아즈나블	l w3
+layout/ssmasterselect#27	0,0,192,32	코우 우라키	l w3
+layout/ssmasterselect#28	0,0,192,32	아나벨 가토	l w3
+layout/ssmasterselect#29	0,0,192,32	카미유 비단	l w3
+layout/ssmasterselect#30	0,0,192,32	크와트로 바지나	l w3
+layout/ssmasterselect#31	0,0,192,32	제리드 메사	l w3
+layout/ssmasterselect#32	0,0,192,32	쥬도 아시타	l w3
+layout/ssmasterselect#33	0,0,192,32	하만 칸	l w3
+layout/ssmasterselect#34	0,0,192,32	아무로 레이	l w3
+layout/ssmasterselect#35	0,0,192,32	샤아 아즈나블	l w3
+layout/ssmasterselect#36	0,0,192,32	버나지 링크스	l w3
+layout/ssmasterselect#37	0,0,192,32	시북 아노	l w3
+layout/ssmasterselect#38	0,0,192,32	토비아 아로낙스	l w3
+layout/ssmasterselect#39	0,0,192,32	웃소 에빈	l w3
+layout/ssmasterselect#40	0,0,192,32	도몬 캇슈	l w3
+layout/ssmasterselect#41	0,0,192,32	히이로 유이	l w3
+layout/ssmasterselect#42	0,0,192,32	젝스 마키스	l w3
+layout/ssmasterselect#43	0,0,192,32	가로드 란	l w3
+layout/ssmasterselect#44	0,0,192,32	로랑 세아크	l w3
+layout/ssmasterselect#45	0,0,192,32	키라 야마토	l w3
+layout/ssmasterselect#46	0,0,192,32	아스란 자라	l w3
+layout/ssmasterselect#47	0,0,192,32	신 아스카	l w3
+layout/ssmasterselect#48	0,0,192,32	세츠나 F 세이에이	l w3
+layout/ssmasterselect#49	0,0,192,32	미스터 부시도	l w3
+layout/ssmasterselect#50	0,0,256,32	건담	r w3
+layout/ssmasterselect#51	0,0,256,32	샤아 전용 겔구그	r w3
+layout/ssmasterselect#52	0,0,256,32	건담 시작1호기 Fb	r w3
+layout/ssmasterselect#53	0,0,256,32	건담 시작2호기	r w3
+layout/ssmasterselect#54	0,0,256,32	Z건담	r w3
+layout/ssmasterselect#55	0,0,256,32	백식	r w3
+layout/ssmasterselect#56	0,0,256,32	건담 Mk-II	r w3
+layout/ssmasterselect#57	0,0,256,32	ZZ건담	r w3
+layout/ssmasterselect#58	0,0,256,32	큐베레이	r w3
+layout/ssmasterselect#59	0,0,256,32	ν건담	r w3
+layout/ssmasterselect#60	0,0,256,32	사자비	r w3
+layout/ssmasterselect#61	0,0,256,32	유니콘 건담	r w3
+layout/ssmasterselect#62	0,0,256,32	건담 F91	r w3
+layout/ssmasterselect#63	0,0,256,32	크로스본 건담 X1	r w3
+layout/ssmasterselect#64	0,0,256,32	V건담	r w3
+layout/ssmasterselect#65	0,0,256,32	샤이닝 건담	r w3
+layout/ssmasterselect#66	0,0,256,32	윙 건담	r w3
+layout/ssmasterselect#67	0,0,256,32	톨기스	r w3
+layout/ssmasterselect#68	0,0,256,32	건담 X	r w3
+layout/ssmasterselect#69	0,0,256,32	∀건담	r w3
+layout/ssmasterselect#70	0,0,256,32	에일 스트라이크 건담	r w3
+layout/ssmasterselect#71	0,0,256,32	이지스 건담	r w3
+layout/ssmasterselect#72	0,0,256,32	소드 임펄스 건담	r w3
+layout/ssmasterselect#73	0,0,256,32	건담 엑시아	r w3
+layout/ssmasterselect#74	0,0,256,32	어헤드 사키가케	r w3

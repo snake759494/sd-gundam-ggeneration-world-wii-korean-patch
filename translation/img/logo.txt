@@ -1,0 +1,70 @@
+layout/ssmasterselect#100	0,0,1,1	기동전사 건담	L h12
+layout/ssmasterselect#101	0,0,1,1	기동전사 건담 0083 스타더스트 메모리	L h12
+layout/ssmasterselect#102	0,0,1,1	기동전사 Z건담	L h12
+layout/ssmasterselect#103	0,0,1,1	기동전사 건담 ZZ	L h12
+layout/ssmasterselect#104	0,0,1,1	기동전사 건담 역습의 샤아	L h12
+layout/ssmasterselect#105	0,0,1,1	기동전사 건담 UC	L h12
+layout/ssmasterselect#106	0,0,1,1	기동전사 건담 F91	L h12
+layout/ssmasterselect#107	0,0,1,1	기동전사 크로스본 건담	L h12
+layout/ssmasterselect#108	0,0,1,1	기동전사 V건담	L h12
+layout/ssmasterselect#109	0,0,1,1	기동무투전 G건담	L h12
+layout/ssmasterselect#110	0,0,1,1	신기동전기 건담W	L h12
+layout/ssmasterselect#111	0,0,1,1	기동신세기 건담X	L h12
+layout/ssmasterselect#112	0,0,1,1	∀건담	L h12
+layout/ssmasterselect#113	0,0,1,1	기동전사 건담 SEED	L h12
+layout/ssmasterselect#114	0,0,1,1	기동전사 건담 SEED DESTINY	L h12
+layout/ssmasterselect#115	0,0,1,1	기동전사 건담 00	L h12
+stageselect/cllrogo.zip:seriesrogo.txd#0	0,0,1,1	기동전사 건담	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#1	0,0,1,1	기동전사 건담 제08MS소대	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#2	0,0,1,1	기동전사 건담 MS IGLOO	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#3	0,0,1,1	기동전사 건담 0080 포켓 속의 전쟁	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#4	0,0,1,1	기동전사 건담 0083 스타더스트 메모리	L h10 b87 z168 u7 f
+stageselect/cllrogo.zip:seriesrogo.txd#5	0,0,1,1	ADVANCE OF Z 티탄즈의 깃발 아래	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#6	0,0,1,1	기동전사 Z건담	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#7	0,0,1,1	건담 센티넬	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#8	0,0,1,1	기동전사 건담 ZZ	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#9	0,0,1,1	기동전사 건담 역습의 샤아	L h10 b87 z168 u5 f
+stageselect/cllrogo.zip:seriesrogo.txd#10	0,0,1,1	기동전사 건담 UC	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#11	0,0,1,1	기동전사 건담 섬광의 하사웨이	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#12	0,0,1,1	건담 F90	L h10 b87 z168 f
+stageselect/cllrogo.zip:seriesrogo.txd#13	0,0,1,1	실루엣 포뮬러 91	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#14	0,0,1,1	기동전사 건담 F91	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#15	0,0,1,1	기동전사 크로스본 건담	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#16	0,0,1,1	기동전사 크로스본 건담 스컬 하트	L h10 b87 z168 u3 f
+stageselect/cllrogo.zip:seriesrogo.txd#17	0,0,1,1	기동전사 크로스본 건담 강철의 7인	L h10 b87 z168 u3 f
+stageselect/cllrogo.zip:seriesrogo.txd#18	0,0,1,1	기동전사 V건담	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#19	0,0,1,1	기동무투전 G건담	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#20	0,0,1,1	신기동전기 건담W	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#21	0,0,1,1	신기동전기 건담W Endless Waltz	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#22	0,0,1,1	기동신세기 건담X	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#23	0,0,1,1	∀건담	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#24	0,0,1,1	기동전사 건담 SEED	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#25	0,0,1,1	기동전사 건담 SEED ASTRAY	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#26	0,0,1,1	기동전사 건담 SEED X ASTRAY	L h10 b87 z168 u6 f
+stageselect/cllrogo.zip:seriesrogo.txd#27	0,0,1,1	기동전사 건담 SEED DESTINY	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#28	0,0,1,1	기동전사 건담 SEED C.E.73 STARGAZER	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#29	0,0,1,1	기동전사 건담 00	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#30	0,0,1,1	기동전사 건담 00 세컨드 시즌	L h10 b87 z168
+stageselect/cllrogo.zip:seriesrogo.txd#31	0,0,1,1	SD건담 삼국전	L h10 b87 z168
+stageselect/stageimage101.zip:stageimage101.txd#1	0,0,1,1	기동전사 건담	L h10
+stageselect/stageimage102.zip:stageimage102.txd#1	0,0,1,1	기동전사 건담 제08MS소대	L h10
+stageselect/stageimage103.zip:stageimage103.txd#1	0,0,1,1	기동전사 건담 SEED	L h10 x79 f
+stageselect/stageimage104.zip:stageimage104.txd#1	0,0,1,1	∀건담	L h10 x79 f
+stageselect/stageimage105.zip:stageimage105.txd#1	0,0,1,1	기동전사 건담 00	L h10
+stageselect/stageimage106.zip:stageimage106.txd#1	0,0,1,1	기동전사 건담 ZZ	L h10 x79 f
+stageselect/stageimage109.zip:stageimage109.txd#1	0,0,1,1	기동무투전 G건담	L h10 x79 f
+stageselect/stageimage110.zip:stageimage110.txd#1	0,0,1,1	신기동전기 건담W	L h10 x79 f
+stageselect/stageimage201.zip:stageimage201.txd#1	0,0,1,1	기동전사 건담 0080 포켓 속의 전쟁	L h10
+stageselect/stageimage202.zip:stageimage202.txd#1	0,0,1,1	기동전사 건담 역습의 샤아	L h10 x79 f
+stageselect/stageimage203.zip:stageimage203.txd#1	0,0,1,1	기동전사 건담 SEED ASTRAY	L h10 x79 f
+stageselect/stageimage204.zip:stageimage204.txd#1	0,0,1,1	기동전사 건담 SEED DESTINY	L h10 x79 f
+stageselect/stageimage205.zip:stageimage205.txd#1	0,0,1,1	기동신세기 건담X	L h10 x79 f
+stageselect/stageimage206.zip:stageimage206.txd#1	0,0,1,1	기동전사 건담 MS IGLOO	L h10 x79 f
+stageselect/stageimage207.zip:stageimage207.txd#1	0,0,1,1	기동전사 건담 0083 스타더스트 메모리	L h10 x79 f
+stageselect/stageimage208.zip:stageimage208.txd#1	0,0,1,1	기동전사 건담 UC	L h10 x79 f
+stageselect/stageimage209.zip:stageimage209.txd#1	0,0,1,1	기동전사 Z건담	L h10 x79 f
+stageselect/stageimage301.zip:stageimage301.txd#1	0,0,1,1	기동전사 건담 SEED C.E.73 STARGAZER	L h10 x79 f
+stageselect/stageimage302.zip:stageimage302.txd#1	0,0,1,1	기동전사 크로스본 건담	L h10 x79 f
+stageselect/stageimage303.zip:stageimage303.txd#1	0,0,1,1	기동전사 건담 섬광의 하사웨이	L h10
+stageselect/stageimage306.zip:stageimage306.txd#1	0,0,1,1	기동전사 V건담	L h10
+stageselect/stageimage502.zip:stageimage502.txd#1	0,0,1,1	SD건담 G제네레이션 월드	L h10 x79 f

@@ -1,0 +1,207 @@
+layout/gallery#5	0,0,160,32	프로필	w3
+layout/gallery#5	0,33,185,65	사운드 테스트	w3
+layout/gallery#5	0,66,126,98	전투 데모	w3
+layout/gallery#5	0,99,134,131	크레디트	w3
+layout/gallery#5	0,132,116,162	무비	w3
+layout/gallery#5	0,163,132,194	등장 작품	w3
+layout/gallery#5	136,117,194,133	유닛	i w3
+layout/gallery#5	195,117,253,133	유닛	i w3
+layout/gallery#5	118,136,177,153	캐릭터	i w3
+layout/gallery#5	177,136,236,153	캐릭터	i w3
+layout/gallery#5	133,155,170,174	전함	i w3
+layout/gallery#5	172,155,210,174	전함	i w3
+layout/gallery#5	141,176,193,193	전환	w3
+layout/gallery#5	176,196,253,217	연속 재생	w3
+layout/gallery#6	64,38,108,55	재　생
+layout/gallery#6	111,38,157,55	정　지
+layout/gallery#10	151,0,216,22	세이브	w3
+layout/gallery#10	151,24,216,47	로드	w3
+layout/gallery#10	151,48,216,71	종료	w3
+layout/gallery#10	92,81,137,99	세이브	w3
+layout/gallery#10	138,81,182,99	로드	w3
+layout/gallery#10	183,81,230,99	종료	w3
+layout/gallery#10	0,102,103,127	게임 종료	w3
+layout/gallery#10	103,102,185,121	게임 종료	w3
+layout/gallery#10	186,102,234,121	삭제	w3
+layout/gallery#11	0,107,79,127	생산 등록 불가
+layout/gallery#11	80,107,157,127	생산 등록 완료
+layout/gallery#11	188,111,242,128	등장 작품	w4
+layout/gameover#0	304,3,452,36	게임 오버
+layout/mapcapturelist#1	64,65,99,79	MS용
+layout/mapcapturelist#1	62,79,99,93	WS용
+layout/opegallery#5	145,21,163,34	변형	B M cffffff gfc9505 w2
+layout/opegallery#6	34,68,95,84	설계 플랜
+layout/opegallery#6	40,85,101,101	설계 플랜
+layout/operoom1#18	0,0,109,22	그룹 편성	w3
+layout/operoom1#18	0,24,101,46	유닛 연구	w3
+layout/operoom1#18	0,48,131,70	캐릭터 육성	w3
+layout/operoom1#18	0,72,133,94	마이 캐릭터 작성	w3
+layout/operoom1#18	0,96,78,118	포획 정리	w3
+layout/operoom1#18	0,120,90,142	각종 목록	w3
+layout/operoom1#18	0,144,76,167	유닛	w3
+layout/operoom1#18	77,144,121,167	전함	w3
+layout/operoom1#18	0,169,44,191	교환	w3
+layout/operoom1#18	44,169,86,191	개발	w3
+layout/operoom1#18	86,169,130,191	설계	w3
+layout/operoom1#18	0,193,90,215	캐릭터	w3
+layout/operoom1#18	0,217,90,240	옵션 파츠	w3
+layout/operoom1#18	90,205,192,226	마이 캐릭터	w3
+layout/operoom1#18	90,227,192,248	렌털 캐릭터	w3
+layout/operoom1#18	111,0,227,21	캐릭터 육성	w3
+layout/operoom1#18	111,24,232,45	마이 캐릭터 작성	w3
+layout/operoom1#18	136,47,233,68	그룹 편성	w3
+layout/operoom1#18	136,70,227,91	유닛 연구	w3
+layout/operoom1#18	136,93,207,114	포획 정리	w3
+layout/operoom1#18	134,116,211,137	각종 목록	w3
+layout/operoom1#18	134,139,221,160	전함 교환	w3
+layout/operoom1#18	134,162,220,183	개발 설계	w3
+layout/operoom1#18	134,185,191,204	유닛	w3
+layout/operoom1#18	193,205,276,226	마이 캐릭터	w3
+layout/operoom1#18	193,228,280,249	렌털 캐릭터	w3
+layout/operoom1#18	281,205,365,226	캐릭터	w3
+layout/operoom1#18	281,228,367,250	옵션 파츠	w3
+layout/operoom1#18	233,0,338,19	그룹 편성	w3
+layout/operoom1#18	233,20,361,39	캐릭터 육성	w3
+layout/operoom1#18	233,41,325,60	포획 정리	w3
+layout/operoom1#18	233,62,314,81	각종 목록	w3
+layout/operoom1#18	316,62,380,81	편성	w3
+layout/operoom1#18	233,82,297,101	개발	w3
+layout/operoom1#18	298,82,364,101	설계	w3
+layout/operoom1#18	233,102,297,121	생산	w3
+layout/operoom1#18	298,102,364,121	교환	w3
+layout/operoom1#18	233,121,318,140	유닛 연구	w3
+layout/operoom1#18	233,142,315,160	옵션 파츠	w3
+layout/operoom1#18	233,161,336,179	마이 캐릭터	w3
+layout/operoom1#18	233,181,363,200	렌털 캐릭터	w3
+layout/operoom1#19	297,35,372,71	전체 해체	S w3
+layout/operoom1#19	373,35,426,71	해체	S w3
+layout/operoom1#19	385,84,440,120	매각	S w3
+layout/operoom2#1	373,58,403,74	함장	k60
+layout/operoom2#1	403,58,433,74	부장	k60
+layout/operoom2#1	433,58,463,74	통신	k60
+layout/operoom2#1	373,75,403,91	조타	k60
+layout/operoom2#1	403,75,433,91	정비	k60
+layout/operoom2#1	433,75,463,91	게스트	k60
+layout/operoom2#5	431,40,465,102	여\n성	S w3
+layout/operoom2#5	474,40,508,102	남\n성	S w3
+layout/operoom2#6	0,0,39,20	만능
+layout/operoom2#6	40,0,80,20	격투
+layout/operoom2#6	0,20,39,41	사격
+layout/operoom2#6	40,20,80,41	각성
+layout/operoom2#6	0,41,39,62	수비
+layout/operoom2#6	40,41,80,62	지휘
+layout/operoom2#6	0,63,53,84	타입
+layout/operoom2#6	9,84,37,100	재생
+layout/operoom2#8	0,21,26,36	이름
+layout/operoom2#8	26,21,52,36	성별
+layout/operoom2#8	52,21,87,36	타입
+layout/operoom2#8	87,18,120,36	재생
+layout/operoom2#8	0,36,27,51	복장
+layout/operoom2#8	27,36,61,51	음성
+layout/operoom2#9	0,29,139,46	렌털 캐릭터
+layout/operoom3#3	3,3,153,29	START 버튼：결정	w4
+layout/operoom3#3	60,32,141,54	획득 완료
+layout/operoom3#6	0,0,139,25	월드 투어	w3
+layout/operoom3#6	0,28,126,52	세이브/로드	w3
+layout/operoom3#6	0,55,103,79	옵션	w3
+layout/operoom3#6	0,82,134,106	튜토리얼	w3
+layout/operoom3#6	0,109,98,133	갤러리	w3
+layout/operoom3#6	0,136,139,160	배틀 시뮬레이터	w3
+layout/operoom3#6	0,163,71,187	편성	w3
+layout/operoom3#6	72,163,143,187	통신	w3
+layout/operoom3#6	0,190,144,214	유닛 컬렉션	w3
+layout/operoom3#6	0,217,107,241	데이터 통신	w3
+layout/operoom3#6	129,228,250,253	데이터 셰어	w3
+layout/operoom3#6	140,0,235,18	월드 투어	w3
+layout/operoom3#6	140,21,226,39	세이브/로드	w3
+layout/operoom3#6	140,42,210,60	옵션	w3
+layout/operoom3#6	140,62,232,80	튜토리얼	w3
+layout/operoom3#6	140,83,208,101	갤러리	w3
+layout/operoom3#6	143,103,241,121	배틀 시뮬레이터	w3
+layout/operoom3#6	140,123,190,143	편성	w3
+layout/operoom3#6	190,123,240,143	통신	w3
+layout/operoom3#6	146,144,244,162	유닛 컬렉션	w3
+layout/operoom3#6	146,165,220,184	데이터 통신	w3
+layout/operoom3#6	146,186,193,204	리셋	w3
+layout/operoom3#6	146,207,228,225	데이터 셰어	w3
+layout/operoom3#18	35,62,62,75	효과
+layout/remotectrl#4	148,0,269,15	Wii리모컨 메모리
+layout/remotectrl#4	306,0,450,19	마이 캐릭터 정보
+layout/remotectrl#4	258,19,344,37	유닛 정보
+layout/remotectrl#4	345,19,408,37	스테이터스
+layout/remotectrl#4	262,40,365,62	데이터 셰어
+layout/remotectrl#5	299,1,367,17	효과 상세
+layout/remotectrl#11	0,14,49,28	점프
+layout/remotectrl#11	0,30,64,43	설계 플랜
+layout/remotectrl#11	0,45,64,58	개발 플랜
+layout/remotectrl#11	0,59,27,74	결정
+layout/remotectrl#11	0,75,26,88	뒤로
+layout/remotectrl#11	0,89,28,103	상세
+layout/remotectrl#11	34,104,62,118	음성
+layout/saveload#10	264,0,366,21	컬렉션	i
+layout/saveload#10	110,50,355,79	남은 용량이 부족합니다
+layout/ssmasterselect#118	12,67,85,86	스테이터스
+layout/ssmasterselect#118	12,87,57,106	결정
+layout/ssworldtour#8	150,0,239,19	월드 뷰
+layout/ssworldtour#8	150,22,239,41	톱 메뉴
+layout/sstopmenu#1	21,120,112,139	월드 뷰
+layout/sstopmenu#1	21,143,78,161	메뉴
+layout/sstopmenu#7	0,0,144,24	유닛 컬렉션	w3
+layout/sstopmenu#7	146,0,244,18	유닛 컬렉션	w3
+layout/sstopmenu#7	0,27,108,52	데이터 통신	w3
+layout/sstopmenu#7	109,27,185,46	데이터 통신	w3
+layout/sstopmenu#7	0,54,99,74	컬렉션	i w3
+layout/title#13	252,204,384,220	SD건담 G제네레이션 월드	A ce8dc30 o000000 w3 i
+layout/tmap#0	146,0,191,18	스타트
+layout/tmap#0	191,0,255,18	캔슬
+layout/tmap#0	150,18,181,36	결정
+layout/tmap#3	5,36,37,54	혼란
+layout/tmap#3	49,36,80,54	약기
+layout/tmap#3	92,36,122,54	보통
+layout/tmap#3	5,54,37,72	강기
+layout/tmap#3	43,54,85,72	초강기
+layout/tmap#3	86,54,129,72	초일격
+layout/tmap#3	2,78,26,89	초일격	D w3
+layout/tmap#3	2,92,26,103	초강기	w3
+layout/tmap#6	96,51,172,79	오버킬\n보너스
+layout/tmap#6	173,51,236,79	크리티컬\n보너스
+layout/tmap#6	0,87,52,115	브레이크\n보너스
+layout/tmap#6	52,87,114,115	시크릿\n보너스
+layout/tmap#7	150,1,181,20	남은
+layout/tmap#7	181,1,230,20	턴	l
+layout/tmap#8	150,1,181,20	남은
+layout/tmap#8	181,1,230,20	턴	l
+layout/tmap#9	205,2,238,31	기	i p3
+layout/tmap#9	1,110,146,137	미행동 유닛	i p3
+layout/tmap#11	6,214,64,243	달성	i
+layout/tmap#11	72,214,133,243	실패	i
+layout/tmap#15	83,2,109,12	적성	B M cffff00 w2
+layout/tmapps#3	0,21,37,49	아군
+layout/tmapps#3	37,21,93,49	출격 중
+layout/tmapps#3	0,79,57,98	편성
+layout/tmapps#3	0,102,80,125	출격 불가
+layout/tmapps#3	82,102,164,125	출격 결정
+battle/misc/parts#0	0,0,123,16	게슈마이디히 판처	i w4
+battle/misc/parts#0	124,0,247,16	아르뮈르 뤼미에르	i w4
+battle/misc/parts#0	0,16,77,31	소닉 실드	i w4
+battle/misc/parts#0	78,16,133,31	I필드	i w4
+battle/misc/parts#0	134,16,236,31	플래닛 디펜서	i w4
+battle/misc/parts#0	0,32,96,48	내빔 코팅	i w4
+battle/misc/parts#0	97,32,164,48	GN필드	i w4
+battle/misc/parts#0	166,32,233,48	빔 실드	i w4
+battle/misc/parts#0	0,48,68,64	페이즈 시프트	i w4
+battle/misc/parts#0	69,48,152,64	안티 빔 폭뢰	i w4
+battle/misc/parts#0	153,48,232,64	초밤 아머	i w4
+battle/misc/parts#0	0,64,87,80	양전자 리플렉터	i w4
+battle/misc/parts#0	90,64,175,80	GN실드 비트	i w4
+battle/misc/parts#0	176,64,244,80	라미네이트 장갑	i w4
+battle/misc/parts#0	0,80,83,96	디펜스 로드	i w4
+battle/misc/parts#0	86,80,151,96	A.B.C.망토	i w4
+battle/misc/parts#0	153,80,216,96	풀 아머	i w4
+battle/misc/parts#0	217,80,244,96	방어	i w4
+battle/misc/parts#0	0,96,76,112	우지 아머	i w4
+battle/misc/parts#0	78,96,143,112	빔 교란막	i w4
+battle/misc/parts#0	144,96,207,112	야타노카가미	i w4
+images/etc/tmapcommon#6	29,7,152,45	아군 출격
+images/etc/tmapcommon#6	156,7,224,45	포획
+images/etc/tmapcommon#12	0,22,31,41	지원

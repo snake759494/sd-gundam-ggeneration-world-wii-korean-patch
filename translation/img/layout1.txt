@@ -1,0 +1,31 @@
+layout/adhoclay#1	82,90,166,107	프로필	D w4
+layout/adhoclay#3	178,20,236,32	프로필	B w4
+layout/adhoclay#3	179,39,204,50	생산	B
+layout/adhoclay#5	185,0,235,19	통 신
+layout/cllgetchara#0	0,0,158,18	유닛 컬렉션	i
+layout/adhoclay#6	123,20,208,39	프로필
+layout/cllgetchara#2	120,0,195,16	개발 힌트	l
+layout/cllgetchara#2	120,18,197,36	설계 힌트	l
+layout/cllgetchara#2	46,48,82,62	버튼
+layout/cllgetchara#2	82,48,168,62	프로필 표시
+layout/cllgetchara#2	47,63,122,81	생산 등록 완료
+layout/cllgetchara#2	0,93,75,111	배치 힌트	l
+layout/cllhint#2	2,63,44,80	입수	w2
+layout/cllhint#2	46,63,89,80	개발	w2
+layout/cllhint#2	90,63,135,80	설계	w2
+layout/cllhint#2	136,63,181,80	힌트	w2
+layout/cllhint#2	0,99,44,117	배치	w2
+layout/clltop#1	84,97,164,117	등장 유닛
+layout/devplan#0	9,0,153,24	사운드 테스트
+layout/devplan#0	167,0,250,24	무비
+layout/devplan#0	0,27,120,51	프로필
+layout/devplan#0	123,27,212,51	전투 데모
+layout/devplan#0	78,86,172,113	크레디트
+layout/devplan#0	173,87,245,98	생산 등록 완료	B
+layout/devplan#1	149,99,210,116	개발 플랜
+layout/exopen#0	134,97,202,118	EX 가이드
+layout/gallery#4	152,0,212,20	무비
+layout/gallery#4	158,23,220,42	전투 데모
+layout/gallery#4	5,59,94,79	프로필
+layout/gallery#4	15,83,118,103	사운드 테스트
+layout/gallery#4	137,83,211,103	크레디트

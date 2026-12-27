@@ -1,0 +1,243 @@
+ssas/stagetitle101.zip:txd#2	0,0,512,64	목마, 출항하다!	p4 q5
+stageselect/ssimage101.zip:ssimage.txd#1	0,0,384,64	목마, 출항하다!	w3
+stageselect/stagettl.zip:stagettl.txd#0	0,0,192,32	목마, 출항하다!	k70
+stageselect/stageimage101.zip:stageimage101.txd#0	0,0,352,32	사이드 7 우주역	i r
+stageselect/wvpname.zip:wvpn101.txd#0	0,0,256,32	사이드 7 우주역	i
+ssas/stagetitle102.zip:txd#2	0,0,512,64	쫓기는 자들	p4 q5
+stageselect/ssimage102.zip:ssimage.txd#1	0,0,384,64	쫓기는 자들	w3
+stageselect/stagettl.zip:stagettl.txd#1	0,0,192,32	쫓기는 자들	k70
+stageselect/stageimage102.zip:stageimage102.txd#0	0,0,352,32	마젤란 잔해	i r
+stageselect/wvpname.zip:wvpn102.txd#0	0,0,256,32	마젤란 잔해	i
+ssas/stagetitle103.zip:txd#2	0,0,512,64	붕괴의 대지	p4 q5
+stageselect/ssimage103.zip:ssimage.txd#1	0,0,384,64	붕괴의 대지	w3
+stageselect/stagettl.zip:stagettl.txd#2	0,0,192,32	붕괴의 대지	k70
+stageselect/stageimage103.zip:stageimage103.txd#0	0,0,352,32	헬리오폴리스	i r
+stageselect/wvpname.zip:wvpn103.txd#0	0,0,256,32	헬리오폴리스	i
+ssas/stagetitle104.zip:txd#2	0,0,512,64	초대받지 않은 자	p4 q5
+stageselect/ssimage104.zip:ssimage.txd#1	0,0,384,64	초대받지 않은 자	w3
+stageselect/stagettl.zip:stagettl.txd#3	0,0,192,32	초대받지 않은 자	k70
+stageselect/stageimage104.zip:stageimage104.txd#0	0,0,352,32	잉그렛사령 녹스	i r
+stageselect/wvpname.zip:wvpn104.txd#0	0,0,256,32	잉그렛사령 녹스	i
+ssas/stagetitle105.zip:txd#2	0,0,512,64	천사강림	p4 q5
+stageselect/ssimage105.zip:ssimage.txd#1	0,0,384,64	천사강림	w3
+stageselect/stagettl.zip:stagettl.txd#4	0,0,192,32	천사강림	k70
+stageselect/stageimage105.zip:stageimage105.txd#0	0,0,352,32	AEU 궤도 엘리베이터	i r
+stageselect/wvpname.zip:wvpn105.txd#0	0,0,256,32	AEU 궤도 엘리베이터	i
+ssas/stagetitle106.zip:txd#2	0,0,512,64	엔드라의 기사	p4 q5
+stageselect/ssimage106.zip:ssimage.txd#1	0,0,384,64	엔드라의 기사	w3
+stageselect/stagettl.zip:stagettl.txd#5	0,0,192,32	엔드라의 기사	k70
+stageselect/stageimage106.zip:stageimage106.txd#0	0,0,352,32	샹그릴라	i r
+stageselect/wvpname.zip:wvpn106.txd#0	0,0,256,32	샹그릴라	i
+ssas/stagetitle107.zip:txd#2	0,0,512,64	새로운 왜곡	p4 q5
+stageselect/ssimage107.zip:ssimage.txd#1	0,0,384,64	새로운 왜곡	w3
+stageselect/stagettl.zip:stagettl.txd#6	0,0,192,32	새로운 왜곡	k70
+stageselect/stageimage107.zip:stageimage107.txd#0	0,0,352,32	콜로니 프라우드	i r
+stageselect/wvpname.zip:wvpn107.txd#0	0,0,256,32	콜로니 프라우드	i
+ssas/stagetitle108.zip:txd#2	0,0,512,64	밀림 사선	p4 q5
+stageselect/ssimage108.zip:ssimage.txd#1	0,0,384,64	밀림 사선	w3
+stageselect/stagettl.zip:stagettl.txd#7	0,0,192,32	밀림 사선	k70
+stageselect/stageimage108.zip:stageimage108.txd#0	0,0,352,32	동남아시아 밀림 지대	i r
+stageselect/wvpname.zip:wvpn108.txd#0	0,0,256,32	동남아시아 밀림 지대	i
+ssas/stagetitle109.zip:txd#2	0,0,512,64	G파이트! 개막!	p4 q5
+stageselect/ssimage109.zip:ssimage.txd#1	0,0,384,64	G파이트! 개막!	w3
+stageselect/stagettl.zip:stagettl.txd#8	0,0,192,32	G파이트! 개막!	k70
+stageselect/stageimage109.zip:stageimage109.txd#0	0,0,352,32	네오 이탈리아 콜로세움	i r
+stageselect/wvpname.zip:wvpn109.txd#0	0,0,256,32	네오 이탈리아 콜로세움	i
+ssas/stagetitle110.zip:txd#2	0,0,512,64	오퍼레이션 메테오	p4 q5
+stageselect/ssimage110.zip:ssimage.txd#1	0,0,384,64	오퍼레이션 메테오	w3
+stageselect/stagettl.zip:stagettl.txd#9	0,0,192,32	오퍼레이션 메테오	k70
+stageselect/stageimage110.zip:stageimage110.txd#0	0,0,352,32	뉴 에드워즈 기지	i r
+stageselect/wvpname.zip:wvpn110.txd#0	0,0,256,32	뉴 에드워즈 기지	i
+ssas/stagetitle201.zip:txd#2	0,0,512,64	루비콘 계획	p4 q5
+stageselect/ssimage201.zip:ssimage.txd#1	0,0,384,64	루비콘 계획	w3
+stageselect/stagettl.zip:stagettl.txd#10	0,0,192,32	루비콘 계획	k70
+stageselect/stageimage201.zip:stageimage201.txd#0	0,0,352,32	리보 콜로니	i r
+stageselect/wvpname.zip:wvpn201.txd#0	0,0,256,32	리보 콜로니	i
+ssas/stagetitle202.zip:txd#2	0,0,512,64	운석의 앞과 뒤	p4 q5
+stageselect/ssimage202.zip:ssimage.txd#1	0,0,384,64	운석의 앞과 뒤	w3
+stageselect/stagettl.zip:stagettl.txd#11	0,0,192,32	운석의 앞과 뒤	k70
+stageselect/stageimage202.zip:stageimage202.txd#0	0,0,352,32	피프스 루나	i r
+stageselect/wvpname.zip:wvpn202.txd#0	0,0,256,32	피프스 루나	i
+ssas/stagetitle203.zip:txd#2	0,0,512,64	아르테미스의 우산	p4 q5
+stageselect/ssimage203.zip:ssimage.txd#1	0,0,384,64	아르테미스의 우산	w3
+stageselect/stagettl.zip:stagettl.txd#12	0,0,192,32	아르테미스의 우산	k70
+stageselect/stageimage203.zip:stageimage203.txd#0	0,0,352,32	아르테미스	i r
+stageselect/wvpname.zip:wvpn203.txd#0	0,0,256,32	아르테미스	i
+ssas/stagetitle204.zip:txd#2	0,0,512,64	부서진 세계	p4 q5
+stageselect/ssimage204.zip:ssimage.txd#1	0,0,384,64	부서진 세계	w3
+stageselect/stagettl.zip:stagettl.txd#13	0,0,192,32	부서진 세계	k70
+stageselect/stageimage204.zip:stageimage204.txd#0	0,0,352,32	유니우스 세븐	i r
+stageselect/wvpname.zip:wvpn204.txd#0	0,0,256,32	유니우스 세븐	i
+ssas/stagetitle205.zip:txd#2	0,0,512,64	작전은 일각을 다툰다	p4 q5
+stageselect/ssimage205.zip:ssimage.txd#1	0,0,384,64	작전은 일각을 다툰다	w3
+stageselect/stagettl.zip:stagettl.txd#14	0,0,192,32	작전은 일각을 다툰다	k70
+stageselect/stageimage205.zip:stageimage205.txd#0	0,0,352,32	얼터너티브	i r
+stageselect/wvpname.zip:wvpn205.txd#0	0,0,256,32	얼터너티브	i
+ssas/stagetitle206.zip:txd#2	0,0,512,64	익몰의 우주	p4 q5
+stageselect/ssimage206.zip:ssimage.txd#1	0,0,384,64	익몰의 우주	w3
+stageselect/stagettl.zip:stagettl.txd#15	0,0,192,32	익몰의 우주	k70
+stageselect/stageimage206.zip:stageimage206.txd#0	0,0,352,32	지구 저궤도상	i r
+stageselect/wvpname.zip:wvpn206.txd#0	0,0,256,32	지구 저궤도상	i
+ssas/stagetitle207.zip:txd#2	0,0,512,64	우주의 하루살이	p4 q5
+stageselect/ssimage207.zip:ssimage.txd#1	0,0,384,64	우주의 하루살이	w3
+stageselect/stagettl.zip:stagettl.txd#16	0,0,192,32	우주의 하루살이	k70
+stageselect/stageimage207.zip:stageimage207.txd#0	0,0,352,32	가시나무 정원	i r
+stageselect/wvpname.zip:wvpn207.txd#0	0,0,256,32	가시나무 정원	i
+ssas/stagetitle208.zip:txd#2	0,0,512,64	노려진 위장선	p4 q5
+stageselect/ssimage208.zip:ssimage.txd#1	0,0,384,64	노려진 위장선	w3
+stageselect/stagettl.zip:stagettl.txd#17	0,0,192,32	노려진 위장선	k70
+stageselect/stageimage208.zip:stageimage208.txd#0	0,0,352,32	인더스트리얼 7	i r
+stageselect/wvpname.zip:wvpn208.txd#0	0,0,256,32	인더스트리얼 7	i
+ssas/stagetitle209.zip:txd#2	0,0,512,64	자브로의 바람	p4 q5
+stageselect/ssimage209.zip:ssimage.txd#1	0,0,384,64	자브로의 바람	w3
+stageselect/stagettl.zip:stagettl.txd#18	0,0,192,32	자브로의 바람	k70
+stageselect/stageimage209.zip:stageimage209.txd#0	0,0,352,32	남미 자브로	i r
+stageselect/wvpname.zip:wvpn209.txd#0	0,0,256,32	남미 자브로	i
+ssas/stagetitle210.zip:txd#2	0,0,512,64	불타는 모래	p4 q5
+stageselect/ssimage210.zip:ssimage.txd#1	0,0,384,64	불타는 모래	w3
+stageselect/stagettl.zip:stagettl.txd#19	0,0,192,32	불타는 모래	k70
+stageselect/stageimage210.zip:stageimage210.txd#0	0,0,352,32	북아프리카 사막 지대	i r
+stageselect/wvpname.zip:wvpn210.txd#0	0,0,256,32	북아프리카 사막 지대	i
+ssas/stagetitle301.zip:txd#2	0,0,512,64	별을 바라보는 자	p4 q5
+stageselect/ssimage301.zip:ssimage.txd#1	0,0,384,64	별을 바라보는 자	w3
+stageselect/stagettl.zip:stagettl.txd#20	0,0,192,32	별을 바라보는 자	k70
+stageselect/stageimage301.zip:stageimage301.txd#0	0,0,352,32	트로야 스테이션	i r
+stageselect/wvpname.zip:wvpn301.txd#0	0,0,256,32	트로야 스테이션	i
+ssas/stagetitle302.zip:txd#2	0,0,512,64	이오의 폭풍	p4 q5
+stageselect/ssimage302.zip:ssimage.txd#1	0,0,384,64	이오의 폭풍	w3
+stageselect/stagettl.zip:stagettl.txd#21	0,0,192,32	이오의 폭풍	k70
+stageselect/stageimage302.zip:stageimage302.txd#0	0,0,352,32	이오	i r
+stageselect/wvpname.zip:wvpn302.txd#0	0,0,256,32	이오	i
+ssas/stagetitle303.zip:txd#2	0,0,512,64	마프티 동란	p4 q5
+stageselect/ssimage303.zip:ssimage.txd#1	0,0,384,64	마프티 동란	w3
+stageselect/stagettl.zip:stagettl.txd#22	0,0,192,32	마프티 동란	k70
+stageselect/stageimage303.zip:stageimage303.txd#0	0,0,352,32	애들레이드	i r
+stageselect/wvpname.zip:wvpn303.txd#0	0,0,256,32	애들레이드	i
+ssas/stagetitle304.zip:txd#2	0,0,512,64	유리의 왕국	p4 q5
+stageselect/ssimage304.zip:ssimage.txd#1	0,0,384,64	유리의 왕국	w3
+stageselect/stagettl.zip:stagettl.txd#23	0,0,192,32	유리의 왕국	k70
+stageselect/stageimage304.zip:stageimage304.txd#0	0,0,352,32	상크 킹덤	i r
+stageselect/wvpname.zip:wvpn304.txd#0	0,0,256,32	상크 킹덤	i
+ssas/stagetitle305.zip:txd#2	0,0,512,64	시선의 끝	p4 q5
+stageselect/ssimage305.zip:ssimage.txd#1	0,0,384,64	시선의 끝	w3
+stageselect/stagettl.zip:stagettl.txd#24	0,0,192,32	시선의 끝	k70
+stageselect/stageimage305.zip:stageimage305.txd#0	0,0,352,32	알래스카 기지	i r
+stageselect/wvpname.zip:wvpn305.txd#0	0,0,256,32	알래스카 기지	i
+ssas/stagetitle306.zip:txd#2	0,0,512,64	우주에서의 저격	p4 q5
+stageselect/ssimage306.zip:ssimage.txd#1	0,0,384,64	우주에서의 저격	w3
+stageselect/stagettl.zip:stagettl.txd#25	0,0,192,32	우주에서의 저격	k70
+stageselect/stageimage306.zip:stageimage306.txd#0	0,0,352,32	카일라스 기리	i r
+stageselect/wvpname.zip:wvpn306.txd#0	0,0,256,32	카일라스 기리	i
+ssas/stagetitle307.zip:txd#2	0,0,512,64	메멘토 모리 공략전	p4 q5
+stageselect/ssimage307.zip:ssimage.txd#1	0,0,384,64	메멘토 모리 공략전	w3
+stageselect/stagettl.zip:stagettl.txd#26	0,0,192,32	메멘토 모리 공략전	k70
+stageselect/stageimage307.zip:stageimage307.txd#0	0,0,352,32	메멘토 모리	i r
+stageselect/wvpname.zip:wvpn307.txd#0	0,0,256,32	메멘토 모리	i
+ssas/stagetitle308.zip:txd#2	0,0,512,64	홍콩 습격	p4 q5
+stageselect/ssimage308.zip:ssimage.txd#1	0,0,384,64	홍콩 습격	w3
+stageselect/stagettl.zip:stagettl.txd#27	0,0,192,32	홍콩 습격	k70
+stageselect/stageimage308.zip:stageimage308.txd#0	0,0,352,32	뉴 홍콩	i r
+stageselect/wvpname.zip:wvpn308.txd#0	0,0,256,32	뉴 홍콩	i
+ssas/stagetitle309.zip:txd#2	0,0,512,64	전율의 결전도	p4 q5
+stageselect/ssimage309.zip:ssimage.txd#1	0,0,384,64	전율의 결전도	w3
+stageselect/stagettl.zip:stagettl.txd#28	0,0,192,32	전율의 결전도	k70
+stageselect/stageimage309.zip:stageimage309.txd#0	0,0,352,32	란타오섬	i r
+stageselect/wvpname.zip:wvpn309.txd#0	0,0,256,32	란타오섬	i
+ssas/stagetitle310.zip:txd#2	0,0,512,64	엔젤 다운 작전	p4 q5
+stageselect/ssimage310.zip:ssimage.txd#1	0,0,384,64	엔젤 다운 작전	w3
+stageselect/stagettl.zip:stagettl.txd#29	0,0,192,32	엔젤 다운 작전	k70
+stageselect/stageimage310.zip:stageimage310.txd#0	0,0,352,32	북해	i r
+stageselect/wvpname.zip:wvpn310.txd#0	0,0,256,32	북해	i
+ssas/stagetitle401.zip:txd#2	0,0,512,64	솔로몬의 아성	p4 q5
+stageselect/ssimage401.zip:ssimage.txd#1	0,0,384,64	솔로몬의 아성	w3
+stageselect/stagettl.zip:stagettl.txd#30	0,0,192,32	솔로몬의 아성	k70
+stageselect/stageimage401.zip:stageimage401.txd#0	0,0,352,32	솔로몬	i r
+stageselect/wvpname.zip:wvpn401.txd#0	0,0,256,32	솔로몬	i
+ssas/stagetitle402.zip:txd#2	0,0,512,64	혈통이라는 이름의 궐기	p4 q5
+stageselect/ssimage402.zip:ssimage.txd#1	0,0,384,64	혈통이라는 이름의 궐기	w3
+stageselect/stagettl.zip:stagettl.txd#31	0,0,192,32	혈통이라는 이름의 궐기	k70
+stageselect/stageimage402.zip:stageimage402.txd#0	0,0,352,32	코어 3	i r
+stageselect/wvpname.zip:wvpn402.txd#0	0,0,256,32	코어 3	i
+ssas/stagetitle403.zip:txd#2	0,0,512,64	변혁의 서곡	p4 q5
+stageselect/ssimage403.zip:ssimage.txd#1	0,0,384,64	변혁의 서곡	w3
+stageselect/stagettl.zip:stagettl.txd#32	0,0,192,32	변혁의 서곡	k70
+stageselect/stageimage403.zip:stageimage403.txd#0	0,0,352,32	다이달로스 기지	i r
+stageselect/wvpname.zip:wvpn403.txd#0	0,0,256,32	다이달로스 기지	i
+ssas/stagetitle404.zip:txd#2	0,0,512,64	황금의 의지	p4 q5
+stageselect/ssimage404.zip:ssimage.txd#1	0,0,384,64	황금의 의지	w3
+stageselect/stagettl.zip:stagettl.txd#33	0,0,192,32	황금의 의지	k70
+stageselect/stageimage404.zip:stageimage404.txd#0	0,0,352,32	오브	i r
+stageselect/wvpname.zip:wvpn404.txd#0	0,0,256,32	오브	i
+ssas/stagetitle405.zip:txd#2	0,0,512,64	흩어지는 빛 속에서	p4 q5
+stageselect/ssimage405.zip:ssimage.txd#1	0,0,384,64	흩어지는 빛 속에서	w3
+stageselect/stagettl.zip:stagettl.txd#34	0,0,192,32	흩어지는 빛 속에서	k70
+stageselect/stageimage405.zip:stageimage405.txd#0	0,0,352,32	아프리카 궤도 엘리베이터	i r
+stageselect/wvpname.zip:wvpn405.txd#0	0,0,256,32	아프리카 궤도 엘리베이터	i
+ssas/stagetitle406.zip:txd#2	0,0,512,64	최후의 보루	p4 q5
+stageselect/ssimage406.zip:ssimage.txd#1	0,0,384,64	최후의 보루	w3
+stageselect/stagettl.zip:stagettl.txd#35	0,0,192,32	최후의 보루	k70
+stageselect/stageimage406.zip:stageimage406.txd#0	0,0,352,32	아 바오아 쿠	i r
+stageselect/wvpname.zip:wvpn406.txd#0	0,0,256,32	아 바오아 쿠	i
+ssas/stagetitle407.zip:txd#2	0,0,512,64	지구 한랭화 작전	p4 q5
+stageselect/ssimage407.zip:ssimage.txd#1	0,0,384,64	지구 한랭화 작전	w3
+stageselect/stagettl.zip:stagettl.txd#36	0,0,192,32	지구 한랭화 작전	k70
+stageselect/stageimage407.zip:stageimage407.txd#0	0,0,352,32	액시즈	i r
+stageselect/wvpname.zip:wvpn407.txd#0	0,0,256,32	액시즈	i
+ssas/stagetitle408.zip:txd#2	0,0,512,64	천사들의 승천	p4 q5
+stageselect/ssimage408.zip:ssimage.txd#1	0,0,384,64	천사들의 승천	w3
+stageselect/stagettl.zip:stagettl.txd#37	0,0,192,32	천사들의 승천	k70
+stageselect/stageimage408.zip:stageimage408.txd#0	0,0,352,32	엔젤 하일로	i r
+stageselect/wvpname.zip:wvpn408.txd#0	0,0,256,32	엔젤 하일로	i
+ssas/stagetitle409.zip:txd#2	0,0,512,64	끝나지 않는 내일로	p4 q5
+stageselect/ssimage409.zip:ssimage.txd#1	0,0,384,64	끝나지 않는 내일로	w3
+stageselect/stagettl.zip:stagettl.txd#38	0,0,192,32	끝나지 않는 내일로	k70
+stageselect/stageimage409.zip:stageimage409.txd#0	0,0,352,32	야킨 두에	i r
+stageselect/wvpname.zip:wvpn409.txd#0	0,0,256,32	야킨 두에	i
+ssas/stagetitle410.zip:txd#2	0,0,512,64	미래를 위하여	p4 q5
+stageselect/ssimage410.zip:ssimage.txd#1	0,0,384,64	미래를 위하여	w3
+stageselect/stagettl.zip:stagettl.txd#39	0,0,192,32	미래를 위하여	k70
+stageselect/stageimage410.zip:stageimage410.txd#0	0,0,352,32	솔레스탈 비잉	i r
+stageselect/wvpname.zip:wvpn410.txd#0	0,0,256,32	솔레스탈 비잉	i
+ssas/stagetitle501.zip:txd#2	0,0,512,64	기만당한 세계	p4 q5
+ssas/stagetitle502.zip:txd#2	0,0,512,64	검은 불사조	p4 q5
+stageselect/ssimage502.zip:ssimage.txd#1	0,0,384,64	검은 불사조	w3
+stageselect/stagettl.zip:stagettl.txd#40	0,0,192,32	검은 불사조	k70
+stageselect/stageimage502.zip:stageimage502.txd#0	0,0,352,32	포인트 제로	i r
+stageselect/wvpname.zip:wvpn502.txd#0	0,0,256,32	포인트 제로	i
+ssas/stagetitle503.zip:txd#2	0,0,512,64	빼앗긴 세계	p4 q5
+stageselect/ssimage503.zip:ssimage.txd#1	0,0,384,64	빼앗긴 세계	w3
+stageselect/stagettl.zip:stagettl.txd#41	0,0,192,32	빼앗긴 세계	k70
+stageselect/stageimage503.zip:stageimage503.txd#0	0,0,352,32	포인트 제로	i r
+stageselect/wvpname.zip:wvpn503.txd#0	0,0,256,32	포인트 제로	i
+ssas/stagetitle504.zip:txd#2	0,0,512,64	눈뜰 때	p4 q5
+stageselect/ssimage504.zip:ssimage.txd#1	0,0,384,64	눈뜰 때	w3
+stageselect/stagettl.zip:stagettl.txd#42	0,0,192,32	눈뜰 때	k70
+stageselect/stageimage504.zip:stageimage504.txd#0	0,0,352,32	포인트 제로	i r
+stageselect/wvpname.zip:wvpn504.txd#0	0,0,256,32	포인트 제로	i
+ssas/stagetitle505.zip:txd#2	0,0,512,64	벗겨진 지구	p4 q5
+stageselect/ssimage505.zip:ssimage.txd#1	0,0,384,64	벗겨진 지구	w3
+stageselect/stagettl.zip:stagettl.txd#43	0,0,192,32	벗겨진 지구	k70
+stageselect/stageimage505.zip:stageimage505.txd#0	0,0,352,32	포인트 제로	i r
+stageselect/wvpname.zip:wvpn505.txd#0	0,0,256,32	포인트 제로	i
+ssas/stagetitle506.zip:txd#2	0,0,512,64	아프로디아	p4 q5
+stageselect/ssimage506.zip:ssimage.txd#1	0,0,384,64	아프로디아	w3
+stageselect/stagettl.zip:stagettl.txd#44	0,0,192,32	아프로디아	k70
+stageselect/stageimage506.zip:stageimage506.txd#0	0,0,352,32	제네레이션 시스템	i r
+stageselect/wvpname.zip:wvpn506.txd#0	0,0,256,32	제네레이션 시스템	i
+ssas/stagetitle507.zip:txd#2	0,0,512,64	새로운 미래로	p4 q5
+stageselect/ssimage507.zip:ssimage.txd#1	0,0,384,64	새로운 미래로	w3
+stageselect/stagettl.zip:stagettl.txd#45	0,0,192,32	새로운 미래로	k70
+stageselect/stageimage507.zip:stageimage507.txd#0	0,0,352,32	제네레이션 시스템 중추부	i r
+stageselect/wvpname.zip:wvpn507.txd#0	0,0,256,32	제네레이션 시스템 중추부	i
+ssas/stagetitle508.zip:txd#2	0,0,512,64	헬 로드	p4 q5
+stageselect/ssimage508.zip:ssimage.txd#1	0,0,384,64	헬 로드	w3
+stageselect/stagettl.zip:stagettl.txd#46	0,0,192,32	헬 로드	k70
+stageselect/stageimage508.zip:stageimage508.txd#0	0,0,352,32	헬 로드	i r
+stageselect/wvpname.zip:wvpn508.txd#0	0,0,256,32	헬 로드	i
+stageselect/wview.zip:wview.txd#1	150,0,239,19	월드 뷰
+stageselect/wview.zip:wview.txd#1	150,22,239,41	톱 메뉴
+stageselect/wview.zip:wview.txd#4	120,0,176,17	줌 IN
+stageselect/wview.zip:wview.txd#4	120,17,186,34	줌 OUT
+stageselect/wview.zip:wview.txd#4	176,0,238,15	거점 선택：
+stageselect/wview.zip:wview.txd#4	186,17,237,33	화면 이동
+stageselect/wview.zip:wview.txd#4	196,33,252,49	랭크 선택

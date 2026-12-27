@@ -1,0 +1,44 @@
+ssas/permanent.zip:K140_b_confus.txd#0	0,0,128,30	빔 컨퓨즈	X w3 k65
+ssas/permanent.zip:b_confus.txd#0	0,0,128,30	빔 컨퓨즈	X w3 k65
+ssas/permanent.zip:K141_b_confusing_m.txd#0	0,0,128,30	교란막	X w3 k65
+ssas/permanent.zip:b_confusing_m.txd#0	0,0,128,30	교란막	X w3 k65
+ssas/permanent.zip:K142_beam_ct.txd#0	0,0,128,30	빔 코팅	X w3 k65
+ssas/permanent.zip:beam_ct.txd#0	0,0,128,30	빔 코팅	X w3 k65
+ssas/permanent.zip:abc.txd#0	0,0,128,30	ABC망토	X w3 k65
+ssas/permanent.zip:k139_abc.txd#0	0,0,128,30	ABC망토	X w3 k65
+ssas/permanent.zip:k023_raminate_m.txd#0	0,0,128,30	라미네이트 장갑	X w3 k65
+ssas/permanent.zip:k043_sonic_s_m.txd#0	0,0,128,30	소닉 실드	X w3 k65
+ssas/permanent.zip:k152_minov.txd#0	0,0,128,30	살포	X w3 k65
+ssas/permanent.zip:minov.txd#0	0,0,128,30	살포	X w3 k65
+ssas/permanent.zip:k158_antibs_m.txd#0	0,0,128,30	안티 B. 실드	X w3 k65
+ssas/permanent.zip:k159_feizshift_m.txd#0	0,0,128,30	페이즈 시프트 장갑	X w3 k65
+ssas/permanent.zip:k160_gp_m.txd#0	0,0,128,30	G. 판처	X w3 k65
+ssas/permanent.zip:k162_antibb_m.txd#0	0,0,128,30	안티 빔 폭뢰	X w3 k65
+ssas/permanent.zip:k164_positron_m.txd#0	0,0,128,30	양전자 리플렉터	X w3 k65
+ssas/permanent.zip:k166_yatanokagami_m.txd#0	0,0,128,30	야타노카가미	X w3 k65
+ssas/permanent.zip:k169_dflood_m.txd#0	0,0,128,30	디펜스 로드	X w3 k65
+ssas/permanent.zip:k170_pra_def_m.txd#0	0,0,128,30	플래닛 D	X w3 k65
+ssas/permanent.zip:k171_gnf_m.txd#0	0,0,128,30	GN필드	X w3 k65
+ssas/permanent.zip:k204_godstf.txd#0	0,0,128,30	갓 S. 타이푼	X w3 k65
+ssas/permanent.zip:k275_wgarmer.txd#0	0,0,128,30	우지 아머	X w3 k65
+ssas/permanent.zip:k335_shield_bit_m.txd#0	0,0,128,30	GN실드 비트	X w3 k65
+ssas/permanent.zip:k341_purge_m.txd#0	0,0,128,30	퍼지	X w3 k65
+ssas/permanent.zip:sys_wakeup.txd#0	0,0,128,30	시스템 기동	X w3 k65
+ssas/permanent.zip:k336_armure_lumiere_m.txd#0	0,0,128,30	아르뮈르	X w3
+ssas/permanent.zip:k336_armure_lumiere_m.txd#0	0,64,128,94	뤼미에르	X w3
+ssas/permanent.zip:K143_conpi.txd#0	22,2,82,38	연계	w3
+ssas/permanent.zip:conpi.txd#0	22,2,82,38	연계	w3
+ssas/k173_fullshield_m.zip:txd#0	0,0,128,30	풀 실드	X w3
+ssas/s008_sienb_m.zip:txd#0	0,0,128,30	지원 방어	X w3
+ssas/s009_engos_m.zip:txd#0	0,0,128,30	원호 사격	X w3
+ssas/permanent.zip:k045_hitention.txd#1	43,8,88,25	초강기	B M cffe050 o301800 w3
+ssas/permanent.zip:k048_confu.txd#0	48,8,78,25	혼란	B M cffffff o0018b0 w3
+ssas/permanent.zip:engobonus.txd#0	24,3,64,23	원호	S w4
+ssas/permanent.zip:k047_s_hitention.txd#0	175,17,224,37	초일격	B M cffe050 o301800 w3
+ssas/permanent.zip:k047_s_hitention.txd#0	104,132,168,192	혼	i w4 m X
+ssas/permanent.zip:k047_s_hitention.txd#0	184,132,246,192	혼	i w4 m X
+ssas/permanent.zip:k047_s_hitention.txd#0	108,194,170,250	혼	i w4 m X
+ssas/secret.zip:txd#0	236,0,288,64	출	w4 m X
+ssas/secret.zip:txd#0	290,0,360,64	현	w4 m X
+ssas/secret.zip:txd#1	404,4,486,92	출	w4 m X
+ssas/secret.zip:txd#1	404,98,490,180	현	w4 m X

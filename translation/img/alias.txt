@@ -1,0 +1,29 @@
+layout/cllhint#0	120,0,195,16	개발 힌트	l
+layout/cllhint#0	120,18,197,36	설계 힌트	l
+layout/cllhint#0	46,48,82,62	버튼
+layout/cllhint#0	82,48,168,62	프로필 표시
+layout/cllhint#0	47,63,122,81	생산 등록 완료
+layout/cllhint#0	0,93,75,111	배치 힌트	l
+layout/clltop#0	120,0,195,16	개발 힌트	l
+layout/clltop#0	120,18,197,36	설계 힌트	l
+layout/clltop#0	46,48,82,62	버튼
+layout/clltop#0	82,48,168,62	프로필 표시
+layout/clltop#0	47,63,122,81	생산 등록 완료
+layout/clltop#0	0,93,75,111	배치 힌트	l
+layout/cllunitselect#1	120,0,195,16	개발 힌트	l
+layout/cllunitselect#1	120,18,197,36	설계 힌트	l
+layout/cllunitselect#1	46,48,82,62	버튼
+layout/cllunitselect#1	82,48,168,62	프로필 표시
+layout/cllunitselect#1	47,63,122,81	생산 등록 완료
+layout/cllunitselect#1	0,93,75,111	배치 힌트	l
+layout/opegallery#4	149,99,210,116	개발 플랜
+layout/remotectrl#29	123,20,208,39	프로필
+layout/saveload#11	134,97,202,118	EX 가이드
+layout/sscapital#2	120,0,195,16	개발 힌트	l
+layout/sscapital#2	120,18,197,36	설계 힌트	l
+layout/sscapital#2	46,48,82,62	버튼
+layout/sscapital#2	82,48,168,62	프로필 표시
+layout/sscapital#2	47,63,122,81	생산 등록 완료
+layout/sscapital#2	0,93,75,111	배치 힌트	l
+layout/sstopmenu#5	134,97,202,118	EX 가이드
+layout/ssworldtour#10	134,97,202,118	EX 가이드

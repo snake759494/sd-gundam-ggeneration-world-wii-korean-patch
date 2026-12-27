@@ -1,0 +1,11 @@
+; 공용 그림 (전투 맵 상태창의 텐션, 출격 중)
+images/common#8	408,3,460,28	혼란
+images/common#8	409,36,460,62	약기
+images/common#8	408,70,460,96	보통
+images/common#8	408,104,462,130	강기
+images/common#8	395,138,473,165	초강기
+images/common#8	396,172,472,198	초일격
+images/common#8	274,189,325,215	초일격	M c4a3a10 offe86a w3
+images/common#8	330,191,376,211	초강기	w3
+images/common#8	118,318,239,368	출격 중	M cfffdf0 oe85000 w4
+layout/tmap#26	35,62,62,75	효과
