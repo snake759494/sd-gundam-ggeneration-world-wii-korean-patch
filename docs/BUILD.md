@@ -6,6 +6,7 @@
 - Python 3.13, NumPy, Pillow, OpenCV, numba, imageio-ffmpeg
 - `work/original.iso` — 원본 ISO, `tools/wit/` — Wiimms ISO Tools, 작업 폴더에 나눔스퀘어 네오 ttf 5종과 서울한강체 EB
 - `src/tools/`를 `tools/py/`로, `translation/`을 `work/tr/out`·`work/tr/img`·`work/tr/mov`·`work/tr/ev`로 복사
+- `zscan.py` → `zscan2.py` → `ztmk.py`를 한 번씩 돌려 묶음 안의 그림을 뽑아 둡니다.
 - `ext.py`, `mkpack.py`로 원본에서 문장을 꺼내 번호표를 만들면 `translation/out`의 번호와 이어집니다.
 - 원문과 번역이 나란히 든 표(화면 스크립트, 실행 파일, 조건문, 이름 자판)는 일본어 원문이 들어 있어 뺐습니다.
 
